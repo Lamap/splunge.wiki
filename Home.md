@@ -15,7 +15,7 @@
 * missing features like image tagging, searching on images
 
 
-## First Step Vision - stablizing
+## First Step Vision - stabilizing
 * upgrade to latest tech stack (angular, cli, dependencies)
 * find stable solution for map sign handling, focusing on
 ** custom icons with easy state handling
