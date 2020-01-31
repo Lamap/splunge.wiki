@@ -34,7 +34,7 @@
 * optimize display
 ** serve map overlays as tiles (map service)
 
-## Third step vision - images
+## Third Step Vision - images
 * work on image display UX
 ** listing of images - scalable: any many
 ** enlarged versions of images
@@ -42,7 +42,7 @@
 ** simple gateway for importing external images into the app's DB
 * introduce tags on images: adding (admin) and searching (public) functionalities
 
-## Far-far Vision - open to community
+## Far-far Vision - open for community
 * commenting under images
 * provide way of community suggestions of location, description
 * stable hosting
