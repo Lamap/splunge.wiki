@@ -14,7 +14,7 @@
 * improvable UX: how to present images and maps the most understandable way
 
 
-# First step vision
+## First step vision
 * upgrade to latest angular
 * find stable solution for map markup handling, focusing on
 ** custom icons with easy state handling
